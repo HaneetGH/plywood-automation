@@ -1,200 +1,246 @@
-# Seedha — plan for a Yamunanagar plywood trading room
+# Seedha — a plan for mill owners, not for investors
 
-Working name: **Seedha** (straight, direct). One line: mill to mill, with the price on the table.
+Working name: **Seedha**. One line: mill to mill, with the price on the table.
 
 This is a plan only. No product code.
 
-Written 2 December 2026 (IST), from public cluster studies, trade reporting, IndiaMART’s own help page, and the public sites of the directories and of M-EX.
+Written 2 December 2026 (IST). The numbers below come from a 2016 cluster study, Tribune reporting from Yamunanagar, the BIS quality-control order, IndiaMART’s own help page, and the public sites of four plywood directories and of the Nagpur metal exchange M-EX. Where two sources disagree, both numbers are kept. A mill owner who has bought wood for decades will know which one is stale. That correction is the start of the pilot, not an embarrassment.
 
-## Executive summary
+## Read this first
 
-Yamunanagar–Jagadhri is a plywood cluster of a few hundred mills and a few hundred peeling units. The trade between them still runs on phone calls. A broker often sits inside the rate. Grade is a sentence until the truck arrives. One mill can be sitting on surplus gum or veneer while the mill down the road has a press waiting.
+You already know how a log becomes a sheet. Many mills in this cluster are on a second generation. Some houses have been in timber and board for something like fifty years. This plan does not explain peeling, drying, or the hot press.
 
-The product is a closed room for that cluster, not a national catalogue. It has two layers.
+It is about one leak that is still on the phone.
 
-1. A trading board, where a factory-to-factory lot or a factory-to-buyer lot shows the BIS licence, the grade, and the species beside the sheets.
-2. A live order book, where mills post surplus or a shortage of gum, veneer, or raw material and match each other at a visible price, with no broker on those tickets.
+A mill is long on gum, or on core, or on face. Another mill, a few kilometres away, is short of the same thing and will lose a press day if it does not find it. Between them sits a call, often a broker, and a rate that the two sides do not both see. On finished board, the same thing happens with grade: “18 mm BWP” is a sentence until the truck is open and the caliper is out.
 
-IndiaMART and four plywood directories already exist. None of them clears a lot or checks the grade. IndiaMART’s own help page says it does not guarantee quality. M-EX in Nagpur already runs the order-book shape for metal: a view fee, a time-bound bid, and a direct deal.
+We are not here to teach the trade. We are here to write the lot down, in a room that only mills can see, and to be corrected when we get a field wrong.
 
-Version one is a website, not an app. The pilot is closed. It starts with mills the founder already knows, plus the peeling yards and gum suppliers those mills already use. The Yamuna Nagar Plywood Association is the path from that room to the rest of the cluster, after the lots are real.
+If a rate in a pitch is invented, throw the pitch out. This document does not quote a gum price or a veneer price. Those are yours. Published figures below are about the cluster, the law, and other people’s websites.
 
-## How the trade works offline
+## What we think we understand
 
-**Wood.** Farmers in Haryana, western Uttar Pradesh, and Punjab grow poplar and eucalyptus. A contractor usually buys the standing trees. Commission agents and timber merchants sell the wood in the mandi. One field study of this chain put that timber commission at 7–10% of the wood price. That figure is for logs, not for finished plywood. Published rates for a plywood broker’s cut were not found.
+Correct any line that is off. The pilot is built on the correction.
 
-The formal path is an open auction over a market-committee weighbridge. The factory, as buyer, pays a 2% market fee. Tribune reporting in July 2023 described loads skipping the auction and the weighbridge. Mills also buy core veneer already peeled, including imported pine and eucalyptus when local poplar is short. Tribune reporting put daily demand above 2 lakh quintals and supply, in the thin years, around 1 to 1.25 lakh quintals, with most of the historical poplar coming from Uttar Pradesh.
+**The cluster.** TERI’s 2016 energy profile, done with the District Industries Centre and the Yamuna Nagar Plywood Association, counted about 300 plywood units and 356 peeling units, plus about 40 saw mills, and put output on the order of 3 million sq ft of plywood products a day. It also said about half of India’s plywood was made here. That share is a 2016 estimate. Do not treat it as this year’s number. Tribune reporting in 2022–23 described about 350 plywood factories and a wider set of peeling units, saw mills, and chipper units together, on the order of 700. This plan uses **300+ plywood mills and 350+ peeling units** as the working size, and expects a mill owner to replace it with the number he actually uses.
 
-**Inside the gate.** Logs are peeled or sawn. Peeling units that are not part of a mill sell core and face to mills that do not peel their own. Sheets are dried. Glue is spread. The pack is hot-pressed, trimmed, and sanded. TERI’s 2016 profile counted about 300 plywood units and 356 peeling units, and estimated on the order of 3 million sq ft of plywood products a day. Later Tribune reporting described about 350 plywood factories and a wider set of peeling, saw, and chipper units. This plan uses **300+ plywood mills and 350+ peeling units** as the working size of the cluster.
+The association TERI met had over 200 members. It is the door to the rest of the cluster. It is not the first meeting. An empty website is an insult to that room. A week of real lots is a reason to ask for an introduction.
 
-**Gum.** The bond is the product. Urea-formaldehyde is the usual resin for interior board. Phenol-formaldehyde and melamine-modified resins are what boiling-water grades depend on. Resin arrives as liquid or powder, with a batch and a shelf life. A bad batch shows up after the press: bubbles, a weak bond, a board that will not survive the boiling-water test. Many small mills buy gum. They do not run a resin plant.
+**Wood, as the cluster has already lived it.** Poplar and eucalyptus come off farmland in Haryana, western Uttar Pradesh, and Punjab. A contractor usually buys the standing trees. Commission agents and timber merchants sell into the mandi. One field study of that farm-wood chain put the agent’s commission at 7–10% of the wood price. That figure is for logs. It is not a plywood broker’s cut. We did not find a published rate for the dalal on finished board, and we will not invent one.
 
-**Quality.** A buyer is not buying “plywood.” He is buying a grade (MR, BWR, BWP, marine, shuttering), a face, a core species, a thickness, and a licence. The Plywood and Wooden Flush Door Shutters (Quality Control) Order, 2024, made the BIS Standard Mark compulsory from 28 February 2025 (later dates for small and micro units). The cheat traders describe is a board sold as 18 mm that measures 15–16 mm, a commercial board sold as BWP, or an ISI mark with no licence number.
+The formal path is an open auction on a market-committee weighbridge. The factory pays a 2% market fee. In July 2023 the Tribune described tractor-loads of poplar going to factories without auction or weighment, which the marketing board treated as a way around that fee and around GST. This product will not be useful for that load. A ticket that cannot carry a GST invoice does not belong on the book. The mills who still want the off-book truck will not be our users. That is a loss we accept.
 
-**The broker and the buyer.** A mill sells to its dealers, to a local trader, or through a broker who has the outstation relationship. A large site often needs more of one grade than one press can finish in the delivery window, so a broker assembles sheets from several mills. The buyer then has one rate and several unknown lots. The broker holds the phone book and the credit judgment. He is also why neither side can see the commission.
+Tribune reporting put the cluster’s appetite above 2 lakh quintals of poplar a day, and supply in the thin years around 1 to 1.25 lakh. Historically about 80% of that wood came from Uttar Pradesh, about 15% from Yamunanagar, about 5% from Punjab. Farmers slowed planting after the rate touched about ₹500 a quintal in 2017. New mills in UP then kept more of the wood at home. Yamunanagar filled the gap with imported pine and eucalyptus core, from southern Africa, Vietnam, Indonesia, and elsewhere. In January 2023 a trader told the Tribune that 18 mm from Kerala was about ₹42–44 a sq ft, Nepal about ₹35–40, and Yamunanagar about ₹48–55. Those are old quotes, not a price list. They are here because the cluster already knows it is squeezed between short local wood and cheaper board from outside.
 
-Outbound dealer sales and that outstation broker stay outside the order book. The book is mill to mill, for gum and veneer. The trading board can carry a finished-board lot to a buyer the mill chooses, with the licence and the grade on the lot. The broker, if he is on that outbound deal, is a named line, not a hidden cut.
+**Inside the gate, in one paragraph, then we stop.** Logs are peeled or sawn. A peeling unit that is not part of a mill sells core, and sometimes face, to a mill that does not peel enough of its own. Sheets are dried. Glue is spread. The pack is pressed, trimmed, and sanded. Core is most of the thickness. Face is the thin outer. Eucalyptus is often preferred to poplar for the face because it is harder. Decorative face is often imported. You know which of your lines are integrated and which still buy sheets from a neighbour. We do not.
 
-## User roles
+**Gum.** The bond is the product. Urea-formaldehyde is the usual resin for interior MR board. Phenol-formaldehyde and melamine-modified resins are what BWR, BWP, and marine grades depend on. Under IS 303:2024 the licensee declares the resin. Liquid resin has a shelf life. A bad batch shows up after the press: bubbles, a weak bond, a board that fails the boiling-water test, a day’s production to argue about. Many mills buy gum. They do not run a resin plant. TERI recorded a proposed common facility for urea-formaldehyde in this cluster, which is a sign the small mill has always bought it. A tanker with days left on the certificate is not “inventory” in the software sense. It is money that dies on a date.
 
-These are different jobs. One login with a buyer/seller switch will not fit them.
+**Grade.** A buyer is not buying “plywood.” He is buying MR, BWR, or BWP, or marine (IS 710), or shuttering (IS 4990). He is buying a face from AA down to CC, a bending class, a core species, a thickness, a ply count, and a formaldehyde class. The Plywood and Wooden Flush Door Shutters (Quality Control) Order, 2024, made the BIS Standard Mark compulsory from 28 February 2025, from 28 May 2025 for small enterprises, and from 28 August 2025 for micro enterprises. Goods made for export are exempt. The cheat the trade already knows is a sheet sold as 18 mm that measures 15–16 mm, a commercial board sold as BWP, or an ISI mark with no licence number. The law did not create that cheat. It made the licence number a thing a serious mill can point at.
 
-- **Factory owner.** Buys core, face, and gum. Sells pressed board. Cares about today’s veneer, today’s resin, and press capacity.
-- **Peeling yard.** The upstream factory. Sells core and sometimes face, by species, thickness, and moisture. Also buys logs. This is the factory-to-factory counterparty.
-- **Gum supplier.** Sells UF, MUF, or PF resin, liquid or powder, plus hardener. The mill needs solids, viscosity, gel time, and a certificate of analysis.
-- **Broker.** Introduces a mill to an outstation buyer, or sometimes a peeling unit to a mill, and is paid by one side or out of the rate. He is not a party on order-book tickets. On an outbound board lot he can be named, with the commission visible to both principals.
-- **Bulk buyer.** A distributor placing a truck, a furniture factory on a schedule, or a contractor who needs one grade across a project and more sheets than one mill can press on time.
+**The broker, said carefully.** A mill sells to its own dealers, to a local trader, or through a broker who has the outstation buyer and the credit judgment. A project often needs more of one grade than one press can finish in the delivery window, so someone assembles sheets from several mills. The buyer then has one rate and several unknown lots. That broker is not a bug. He is how board has left Yamunanagar for decades. Removing him from dealer sales would be ignorant, and the mills would say so in the first meeting.
 
-Carpenters and retail walk-ins are a different business. They stay out, so the room does not become another IndiaMART.
+The place he does not need to sit is a tanker of UF moving from one Jagadhri mill to another, or a stack of core that a peeling yard can deliver before Thursday. That trade is already neighbour to neighbour. The phone call and the cut are habit, not a service.
 
-## Two product layers
+So the product splits the work.
+
+- Mill to mill, gum and veneer: no broker on the ticket. Both sides see the price.
+- Finished board leaving the city, or a project split across mills: the broker can stay, but his commission is a line both principals see. Not a second story.
+
+## The morning this is for
+
+This is a composite, not a claim about a named mill.
+
+A peeling yard has core it will not place today. Poplar, a thickness the yard already knows, moisture already measured, a square-foot count. By evening the stack is either sold through two calls or it sits.
+
+A mill three kilometres away is short of that core. The press is planned. The usual supplier is late. The broker who “can arrange it” adds a number the mill never sees broken out, and the yard never sees the mill’s name.
+
+Somewhere else a tank has UF with eighteen days left on the certificate. The mill will not press that much MR this week. The resin company will not take it back. Another mill is about to order a fresh tanker for a smaller gap.
+
+None of this is a discovery. It is Tuesday. The only new thing is a written lot, a price both sides see, and a truck that moves without a third story.
+
+## What we will not do
+
+A room full of people who have done this for fifty years will end the meeting if we do any of the following.
+
+- Put a mill’s rate on the open internet, or publish “today’s gum rate in Yamunanagar.”
+- Tell a mill what his gum or his core is worth. He types the price. We do not.
+- Remove the broker from outstation dealer sales.
+- Promise that the other mill will pay. Credit is a judgment you already make. We record the lot. We do not guarantee the money.
+- Help a load that skips the market fee and GST.
+- Ask an owner to maintain a catalogue, upload a logo, and buy leads.
+- Explain ISI marks, as if the mill had not lived through the quality-control order.
+- Arrive with a rupee figure we found on a blog.
+
+## Who is in the room
+
+These are different jobs. One login with a buyer/seller switch is how IndiaMART treats a mill as a shopkeeper.
+
+- **Factory owner.** Buys core, face, and gum. Sells pressed board. Cares about today’s sheets, today’s resin, and whether the press runs.
+- **Peeling yard.** Sells core and sometimes face, by species, thickness, and moisture. This is the other factory, not a “vendor” in a directory.
+- **Gum supplier.** Sells UF, MUF, or PF, liquid or powder, plus hardener. The mill needs the certificate, the solids, and the date it dies. A product photo is useless.
+- **Broker.** Stays on board that leaves the city, and on a project that one mill cannot fill. He is named. His commission is a number, not a secret. He cannot post on the mill-to-mill book. If he is not a mill, he is not a party to a gum ticket.
+- **Bulk buyer.** A dealer placing a truck, a furniture factory on a schedule, or a contractor who needs one grade and more sheets than one press can finish. He sees the trading board, only if a mill lets him in. He does not see the gum book.
+
+Carpenters and retail walk-ins stay out. The day this room serves them, it has become another classified site, and the mills will leave.
+
+## The two layers, in the words of a lot
 
 ### Trading board
 
 A lot, not a permanent product page. Factory to factory, or factory to a buyer the mill allows in.
 
-Each lot shows:
+On the lot, before anyone talks price:
 
-- BIS licence number and what the licence covers
-- Grade (MR, BWR, BWP, or the relevant Indian Standard)
-- Face type and core species
-- Nominal thickness and, when measured, the actual thickness
-- Square feet, and the day it can be loaded
+- BIS licence number, and what that licence actually covers (grade, thickness range, formaldehyde class)
+- Grade: MR, BWR, BWP, marine, or shuttering, named against the standard
+- Face and core species
+- Nominal thickness and, when someone has measured it, the actual thickness
+- Square feet, ply count if it matters, and the day it can be loaded
+- A photo of the stamp on the bundle, taken that day
 
-A photo of the stamp sits on the lot. After delivery the buyer records acceptance or a deduction. That history is the reputation. A stock photo is not.
+After the truck arrives, the buyer records one line: accepted, or a deduction, and why. Thickness short. Face not as stated. Bond failed. That line is the reputation. A star badge is not.
 
-### Order book
+A stock photo cannot be attached. If the mill will not photograph the stamp, the lot does not go up.
 
-A post is either an offer (I have this) or a bid (I need this). It dies the same day unless the mill refreshes it. That expiry is what makes the book live.
+### The live book, for gum, core, and face
 
-Shared fields: mill (or hidden until the other side accepts, for a distress lot), material, quantity, the smallest slice another mill may take, a firm ex-factory price, locality, pickup or need-by window, whether a GST invoice will be cut, a photo from that day.
+A post is either an offer (I have this) or a bid (I need this). It dies the same evening unless the mill refreshes it. A catalogue entry from March is how you lie to a neighbour without meaning to. The expiry is what makes the book something a press manager can trust at 7 in the morning.
 
-Gum adds chemistry (UF, MUF, or PF), liquid or powder, solids, batch, expiry, and a photo of the certificate of analysis.
+Every ticket carries: quantity and unit, the smallest slice another mill may take, a firm ex-factory price, the locality (not the gate, until the price is accepted), the pickup or need-by window, whether a GST invoice will be cut, and a photo from that day.
 
-Veneer adds species, thickness, moisture with a meter photo, square feet, and grade.
+Gum adds: UF, MUF, or PF; liquid or powder; solids if the mill has the number; batch; the date on the certificate; expiry; a photo of the certificate of analysis. No certificate, no gum ticket. A mill should not press BWP on an unknown phenolic batch because a screen said “waterproof resin.”
 
-A match is narrow. Same material. Compatible spec. The bid is at or above the offer, or the seller hits a resting bid. Partial fills are allowed, because one surplus tanker often covers two short mills. Among matches, the earlier price wins, then the nearer mill.
+Veneer adds: species, thickness in millimetres, moisture with a meter photo, square feet, and the yard’s own grade words. Moisture is the field that goes stale overnight. The mill who buys sets the band he will accept. We do not invent a “correct” moisture.
 
-There is no broker field. An account that is not a mill cannot post on this book.
+A match is narrow, on purpose.
 
-Who sees the price:
+- Same material.
+- The spec fits the band the buyer wrote (species, thickness, chemistry, moisture).
+- The bid is at or above the offer, or the seller hits a resting bid.
+- A partial fill is allowed. One tanker often covers two short mills. The rest stays on the book until the evening.
+- If two mills fit, the earlier price wins, then the nearer gate.
 
-- Only mills in the room.
-- A mill sees firm prices if it has a live post of its own, or a completed lot recently. Scrolling is not free.
-- No published “today’s gum rate” for the cluster. A ticker will empty the book.
-- Settlement in version one is a GST invoice between the two mills. The platform keeps the ticket and the invoice number. It does not take title and it does not guarantee payment.
+There is no broker field on this ticket. There is no place to type a commission. That is deliberate.
 
-## Competitors
+### Who sees the price
 
-| Name | What it is | What it does not do |
+Neighbours will not publish a tank level to the whole cluster, and they should not. A public surplus reads as distress. A public shortage reads as a chance to hold material back. The book only works if seeing it costs something.
+
+- Only mills in the room see it. Brokers, dealers, resin brands, and the public do not.
+- You see firm prices only if you yourself have a live post this week, or you completed a lot in the last month. A mill that only scrolls is collecting rates. He does not get them.
+- A distress lot can hide the mill’s name until the other side accepts the price. The spec and the price stay visible. After acceptance, the gate is on the ticket, because someone has to open the godown.
+- There is no cluster ticker. Both sides of a trade see the price they are crossing. Other qualified mills see resting bids and offers. Nobody gets a headline rate to forward on WhatsApp.
+- Settlement in the first version is a GST invoice between the two mills. The platform keeps the ticket, the price, and the invoice number. It does not take the goods and it does not guarantee the payment.
+
+### One match, without a made-up price
+
+Mill A has UF it will not use before the certificate date. Mill B needs a part of that quantity before a press run. The chemistry matches. Mill B’s bid is at or above Mill A’s offer, or Mill A accepts Mill B’s bid. The slice moves. The remainder stays posted until evening. If Mill A does not want the neighbour to know he is long, the name opens only when Mill B takes the price. The truck still goes to a known gate. The invoice is between the two mills. We are not on it.
+
+If the moisture, the solids, or the square feet were wrong, Mill B says so on the ticket. One miss is a note. Repeat misses lose the right to post. That is the only punishment the room has, and it is enough, because the room is small and everyone already knows the trucks.
+
+## Questions a serious owner should ask
+
+These are the questions we expect in the first meeting. The answers are the product.
+
+**Will my neighbour see that I am short, and hold veneer back?**
+Only mills who are themselves in the market see firm prices. A shortage can be posted with the name hidden until someone accepts. The spec is visible. The desperation is not a broadcast.
+
+**Will you take a cut like a broker?**
+Not in the pilot. There is no commission field on a gum or veneer ticket. After the room is real, the candidates are a small fee on a matched lot, or a flat monthly fee per mill. Never a hidden number inside the rate. If we cannot say the fee out loud, we do not charge it.
+
+**What if he does not pay?**
+We do not cover it. You already give credit to mills you know, and you already refuse it to mills you do not. The book does not make a stranger safe. It makes the lot and the price visible to a mill you were going to call anyway.
+
+**What if the moisture or the thickness is a lie?**
+The post carries a meter photo or a caliper photo from that day. You confirm on arrival. A lie is written on his name. The second lie costs him the right to post. We will not pretend a photograph is a lab. A lab is for the fight you cannot settle, not for every truck.
+
+**My broker will be angry.**
+He should be angry only if we pretend he is useless. He is not, on board that leaves the city. He is not needed on a tanker moving inside the cluster. If he brought an outstation buyer, his commission is written on that deal, and both sides see it. He gets paid a known figure instead of defending two stories.
+
+**I do not have time to type.**
+You should not. We stand in the yard one morning and post what is actually there. The post dies in the evening. You are not maintaining a website. If the second week is still us typing, the product is wrong.
+
+**Why would I show you my stock when you know less than my munim?**
+You would not show it to us as a company. You would show it to two or three mills you already sell to, on a screen instead of a call, because the call is where the third number appears. We are in the yard to be corrected, not to value the stock.
+
+**IndiaMART already has my listing.**
+A listing is a phone number. IndiaMART’s own help page says it does not guarantee quality, authenticity, or legality. It has no field for a licence scope, a face, a core, a moisture reading, a certificate date, or a broker’s commission. Your listing can stay. It is not this.
+
+## What already exists, and why it has not moved a lot
+
+You have been listed. The listing did not clear a tanker.
+
+| Name | What an owner actually gets | What he does not get |
 | --- | --- | --- |
-| PlywoodBazar (Nashik) | National interior directory. Listings, requirements, flash sales, paid subscriptions. Founded 2022 or 2023. Tracxn’s public summary lists it as unfunded. The iOS app showed 2 ratings when checked. | No lot record, no BIS check, no broker line, no mill-to-mill book. |
-| PlyNews | Directory plus industry news. Its own pages have claimed a large user count and “no commission.” Those counts were not verified. | A phone book. No cleared lots. |
-| WoodFace | Marketplace pages wrapped in a media brand (YouTube and Instagram, self-reported). | Audience. Not a veneer or gum workflow. |
-| PlyNetwork (Noida) | A plywood and laminates showcase. No public usage figures. The homepage returned an error when fetched for this research. | Same directory pattern. |
-| IndiaMART | The default place a buyer looks. Matchmaking is product, price, location, and quantity, so an enquiry reaches listings. | Its help page, updated 17 June 2026, says it does not guarantee quality, authenticity, or legality. A TrustSEAL is not a physical inspection. There is no field for a licence scope, a face, a core, a moisture reading, or a broker’s commission. |
-| M-EX (Nagpur) | A metal exchange, not a plywood site. This is the reference for the order book, not a rival for the cluster. | It does not trade gum or veneer. |
+| PlywoodBazar (Nashik) | A page, a subscription, a requirement board. Founded 2022 or 2023. The public company summary lists it as unfunded. The phone app had 2 ratings when we looked. | A lot with a licence, a same-day gum ticket, a broker line. |
+| PlyNews | A directory and industry news. Its own pages have claimed a very large user count. We could not verify it. | A cleared lot. |
+| WoodFace | A media brand with marketplace pages. | A veneer or gum workflow. |
+| PlyNetwork (Noida) | A showcase. The site errored when we opened it. | Evidence that anyone trades there. |
+| IndiaMART | The place a stranger looks. | A guarantee. Their help page, updated 17 June 2026, says they do not control quality. A TrustSEAL is a GST number and a phone that was answered, not a visit to the godown. |
+| M-EX, Nagpur | Not a plywood site. A metal exchange. This is the shape we are copying, not a rival. | Gum, core, or face. |
 
-No funded company was found whose product is factory-to-factory plywood and veneer trade in this cluster.
+No one we could find runs a same-day surplus and shortage book between plywood mills.
 
-### What M-EX does, and what version one copies
+### What M-EX does, said plainly
 
-A seller on M-EX lists grade, size, quantity, location, and a reserve. Staff approve the listing. A buyer pays a view fee before he sees the full grade and the test certificate, which is how M-EX keeps rate-collectors out. Bids sit in a window. The high bid at or above the reserve wins, or the low offer at or below a buyer’s ceiling. Both sides get a deal confirmation and then deal direct. M-EX charges published fees. It does not take a hidden margin inside the price. Homepage volumes on that site are the company’s own figures, not an audited number. The mechanism is the lesson, not the headline count.
+A metal seller lists grade, size, quantity, location, and a reserve. Staff look at the listing before it is live. A buyer pays a small view fee before he sees the full grade and the test certificate, so people cannot collect rates for sport. Bids sit in a window. The high bid at or above the reserve wins. Both sides get a written confirmation and then deal with each other. M-EX charges a published fee. It does not sit inside the price as a broker. The volumes on its homepage are its own figures. The mechanism is the lesson.
 
-Version one copies the lot, the firm price, the window, and the direct deal. It skips the view fee while the room is only mills who already know each other. The price is visible to those mills, not to the open web. If the room later fills with people who only want to read rates, the view fee is the tool to add.
+We copy the lot, the firm price, the window, and the direct deal. We skip the view fee while the room is only mills who already know each other. If the room later fills with people who only want to read rates, the view fee is how we keep them out. Not before. A fee in a ten-mill circle is an insult. A rule is enough: you see prices only if you are in the market yourself.
 
-NCDEX is the other kind of exchange: an anonymous book that matches standard contracts by price and time, then settles delivery through a clearing house. Veneer is not a standard contract. A stack of poplar core at 8% moisture is not a stack of eucalyptus core at 14%. Copy price-time priority only after the spec already matches. Do not copy futures, margins, or cash settlement.
+A commodity exchange like NCDEX is the wrong picture to copy whole. It matches standard lots by price and time, then a clearing house settles delivery. A stack of poplar core is not a stack of eucalyptus core. Copy price-and-time only after the spec already matches. Do not copy futures, margins, or cash settlement. This is physical stock with a date on it.
 
-## Why a dedicated room wins
+## Pilot
 
-IndiaMART is built to sell the same enquiry to many subscribers and then step away from quality. That is the opposite of a repeat mill-to-mill relationship.
+Web only. A link opens on the phone already in the owner’s pocket. No Play Store and no App Store in the first version. A yard does not have a week to wait for an app review, and most owners will not install one for a trial.
 
-The four plywood sites already tried “a website for this industry.” The public record is a directory, a news page, and a media brand. None of them is where a Jagadhri mill buys core on a Tuesday.
+Closed. No public signup. No paid listing. No Google ads.
 
-A dedicated room wins because the data is the product: licence, face, core, moisture, thickness, resin batch, and a price both mills can see. A horizontal catalogue will not add that for one cluster. The hard part is not the software. It is that the first mills must write down prices they currently keep in their heads. That is why the pilot is a circle that already trades together.
+In the room, and only these:
 
-## MVP scope
-
-Web only. A link opens on the phone the owner already has. No Play Store and no App Store in version one.
-
-Closed. No public signup. No paid listings. No national search campaign.
-
-In the room:
-
-- The founder’s known mills
+- Mills the founder already knows, and who agree to correct us
 - The peeling yards those mills already buy from
 - The gum supplier those mills already use
-- Two or three peer mills those owners will introduce
+- Two or three peer mills those owners will name
 
-In the product:
+The first morning is not a demo of screens. It is a person standing next to the tank or the stack, posting what is there, and the owner saying what is missing from the ticket. Species words, the way the yard grades face, the unit he actually sells in, the slice he will not break. Those corrections become the fields. A software person guessing the fields is how you get a product the munim will not touch.
 
-- Phone login, GSTIN, and a mill address. A mill trades only after someone has seen the unit, or a mill already in the room has vouched for it.
-- Trading-board lots with licence, grade, and species
-- Order-book offers and bids for gum, core, and face, with a same-day expiry
-- A match when spec and price cross, including a partial fill
-- A written confirmation both sides can open later
-- Hindi and English
-- WhatsApp only as a ping that a post or a confirmation exists. The deal itself is on the site.
+Success is a second order, on the screen, between the same two parties, without a call to us. A count of signups is failure dressed as progress.
 
-Out of version one:
+One week. If the posts are fiction, we stop. We do not “add features.”
 
-- Wallets, credit, and payment guarantees
-- A public price index
-- Retail, laminates, and hardware
-- A native app
-- Broker tickets on the order book
+## After the week, if the lots were real
 
-Success for the pilot is a second order on the site between the same two mills. A count of signups is not success.
+**The suppliers those mills already use.** Peeling yards and the gum supplier post their own lots. Still closed.
 
-## Tech stack
+**One outbound buyer.** A dealer or a project buyer brought by a mill already in the room. His sheets are on the trading board, with the licence and the grade. If a broker brought him, the commission is a line on that deal. It is not on the gum book.
 
-- **Next.js** for the site the mill owner opens on his phone.
-- **Node** as the server behind that site (Next.js server, one process, not a second backend for its own sake).
-- **PostgreSQL** for mills, lots, posts, matches, and the short acceptance note after delivery.
+**Then the association.** The Yamuna Nagar Plywood Association sees a record of lots that moved, not a pitch. The ask is an introduction to members who have the same surplus-and-shortage problem. Not a logo. Not a seminar.
 
-Photos of stamps, calipers, moisture meters, and certificates need file storage beside the database. That can be any ordinary object store. It is not a fourth framework.
+**Later, only if the book is in daily use.** A home-screen app if owners ask for the icon. A view fee if strangers start reading rates. Credit only after there is a stack of invoices, and only with a lender’s balance sheet. Not in the first year of talking.
 
-Version one does not need a mobile binary, a search cluster, or a payments provider.
+## How it is built, briefly
 
-## Go-to-market
+- **Next.js** for the site on the phone.
+- **Node** as the server behind that site. One process. Not a second platform.
+- **PostgreSQL** for mills, lots, posts, matches, and the one-line note after delivery.
 
-The association is the door to the cluster. It is not the first conversation.
+Photos of stamps, calipers, meters, and certificates sit in ordinary file storage next to the database. Hindi and English. WhatsApp only as a ping that a ticket exists. The deal is on the site, where it can be opened again next month. A WhatsApp chat is how the third story starts.
 
-**First, the private circle.** The founder already knows mill owners. That replaces cold visits. Sit in two yards. Post the gum and the core that are actually there. Ask those owners for the two or three peers they already trade with. The Yamuna Nagar Plywood Association, which TERI recorded at over 200 members, is not asked to endorse an empty screen.
+## Open questions we should not pretend to have answered
 
-**Then the association.** Once a handful of mills have repeat lots on the book, take that record to the association as a working book. The ask is an introduction to members, not a logo on a launch. The association’s existing role is welfare and grievance of member mills. A room that moves spare gum inside the cluster is a member problem, which is why they will listen. They will not listen to a directory.
-
-**What not to do.** Do not buy IndiaMART leads. Do not open self-serve signup to dealers across India before the Yamunanagar book is dull and reliable. Do not lead with “we remove the broker.” Outstation board can still move through a named broker. The order book is the part with no broker.
-
-## Phased roadmap
-
-**Phase 0 — one week in known yards.** Five to eight mills. Real surplus and real shortages only. Manual check: a person stands next to the pile or the tank the day the post goes up. Stop if the posts are fiction.
-
-**Phase 1 — the suppliers those mills already use.** Peeling yards and one or two gum suppliers join as posters of their own lots. Still closed.
-
-**Phase 2 — one outbound buyer.** A dealer or a project buyer brought by a mill already in the room. His lots are on the trading board, with licence and grade. If a broker brought him, the commission is a line on that deal, not on the order book.
-
-**Phase 3 — the association.** Show the working record. Ask for member introductions. Still no public catalogue.
-
-**Later, only if the book is in daily use.** A home-screen app if owners ask for one. A view fee if strangers start reading rates. Credit only after there is a stack of invoices and a repayment record, and only with a lender’s balance sheet. Not before.
-
-## Open questions
-
-1. Is Seedha the name the first mill owners will say out loud, or only a working title?
-2. Who pays, and when? The pilot should be free. After that, the candidates are a small fee on a matched lot, or a flat monthly fee per mill. A fee that depends on publishing the cluster’s price will scare the first mills off.
-3. Will a mill show a real tank level to a neighbour? The distress option (name hidden until the price is accepted) needs a yes or no from the first owners, not from us.
-4. Is a same-day expiry right for veneer, and is gum’s expiry the certificate date instead?
-5. Partial fills: will a mill split a tanker, or only sell the whole lot?
-6. GST invoice on every order-book ticket. Some log trade already avoids the mandi fee and tax. The room should be useless for that load. Confirm the first mills accept that loss.
-7. Hindi copy: who writes the words a yard supervisor will actually tap?
-8. BIS licence check stays manual in the pilot. When does a wrong licence number become a block, not a note?
-9. The association: a meeting after phase 0, or only after phase 2 has an outside buyer?
-10. Payments stay off the platform until which milestone, if ever? Known mills already give each other credit. Guaranteeing payment needs capital this plan does not have.
+1. Is Seedha a name an owner will say, or only a working title? If it sounds like a startup, change it in the first meeting.
+2. Who pays after the free week, and can we say the number out loud in the association room?
+3. Will a mill split a tanker, or only release the whole lot? The first two owners decide this, not the software.
+4. Is same-day expiry right for dried veneer, and is the certificate date the only expiry that matters for gum?
+5. Which Hindi words does the yard supervisor actually use for a bid, an offer, and a deduction? If we guess, the screen will feel translated.
+6. The licence check stays manual while the room is small. When does a wrong number block the lot, instead of sitting as a note?
+7. Do we go to the association after the first honest week, or only after an outside buyer has taken board with the grade written on it?
 
 ## Sources
 
-Cluster and supply: [TERI / SAMEEEKSHA, Yamuna Nagar plywood cluster, 2016](https://sameeeksha.org/pdf/clusterprofile/YamunaNagarPlywood.pdf). [Haryana Forest Department, agroforestry](https://haryanaforest.gov.in/agro-forestry-wood-based/). [The Tribune, wood shortage](https://www.tribuneindia.com/news/haryana/wood-shortage-rise-in-prices-leave-manufacturers-dejected-368261/). [The Tribune, loads skipping the mandi, 7 July 2023](https://www.tribuneindia.com/news/haryana/poplar-wood-being-supplied-illegally-523400/). [Astha Foundation note on timber commission agents](https://www.asthafoundation.in/img/29.pdf).
+Cluster and supply: [TERI / SAMEEEKSHA, Yamuna Nagar plywood cluster, 2016](https://sameeeksha.org/pdf/clusterprofile/YamunaNagarPlywood.pdf). [Haryana Forest Department, agroforestry](https://haryanaforest.gov.in/agro-forestry-wood-based/). [The Tribune, wood shortage](https://www.tribuneindia.com/news/haryana/wood-shortage-rise-in-prices-leave-manufacturers-dejected-368261/). [The Tribune, Kerala and Nepal prices, 16 January 2023](https://www.tribuneindia.com/news/haryana/yamunanagar-plywood-industry-sees-competition-from-kerala-nepal-470685/). [The Tribune, loads skipping the mandi, 7 July 2023](https://www.tribuneindia.com/news/haryana/poplar-wood-being-supplied-illegally-523400/). [Astha Foundation note on timber commission agents](https://www.asthafoundation.in/img/29.pdf).
 
-Standards and IndiaMART: [Quality Control Order, S.O. 1377(E), 15 March 2024](https://bis.gov.in/wp-content/uploads/2024/03/Plywood-and-Wooden-flush-door-shutters-QCO-2024.pdf). [IndiaMART help, fraudulent activity, updated 17 June 2026](https://help.indiamart.com/knowledge-base/fraudulent-activity/).
+Standards and IndiaMART: [Quality Control Order, S.O. 1377(E), 15 March 2024](https://bis.gov.in/wp-content/uploads/2024/03/Plywood-and-Wooden-flush-door-shutters-QCO-2024.pdf). [BIS product manual, IS 303:2024](https://www.bis.gov.in/wp-content/uploads/2025/05/PM-IS-303-_May-2025.pdf). [IndiaMART help, fraudulent activity, updated 17 June 2026](https://help.indiamart.com/knowledge-base/fraudulent-activity/).
 
 Directories and the metal exchange: [PlywoodBazar](https://www.plywoodbazar.com/about-us). [PlyNews](https://www.plynews.com/about-us.php). [WoodFace](https://woodface.in/about-us/). [PlyNetwork](https://www.plynetwork.in/). [M-EX, Nagpur](https://www.m-ex.in/).
